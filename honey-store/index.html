@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Hive Honey Co. — Pure, Raw Honey From Our Family Farm</title>
+<meta name="description" content="Raw, unfiltered honey harvested by hand on our family's apiary. Shop wildflower, clover, and buckwheat honey straight from the hive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Golden Hive Honey Co. home">
+      <svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+        <polygon points="20,2 35,11 35,29 20,38 5,29 5,11" fill="var(--color-primary)"/>
+        <polygon points="20,9 29,14.5 29,25.5 20,31 11,25.5 11,14.5" fill="var(--color-background)"/>
+      </svg>
+      <span>Golden Hive <em>Honey Co.</em></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <a href="#story">Our Story</a>
+      <a href="#products">Honey</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary" href="#products">Shop Honey</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Family-run apiary &middot; Est. by hand, jar by jar</p>
+        <h1>Pure, raw honey&mdash;straight from our family&rsquo;s hives.</h1>
+        <p class="hero-lead">
+          My father has tended these hives for over 20 years. Every jar of Golden Hive honey
+          is raw, unfiltered, and harvested by hand&mdash;no shortcuts, no additives, just honey
+          the way bees intended it.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#products">Shop Our Honey</a>
+          <a class="btn btn-ghost btn-lg" href="#story">Meet the Beekeeper</a>
+        </div>
+        <ul class="hero-trust" aria-label="Product highlights">
+          <li>100% Raw &amp; Unfiltered</li>
+          <li>Hand-Harvested</li>
+          <li>Family Owned</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="honeycomb-grid">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <defs>
+              <pattern id="honeycomb" width="34" height="59" patternTransform="scale(1)" patternUnits="userSpaceOnUse">
+                <path d="M17 0 L34 9.8 L34 29.5 L17 39.3 L0 29.5 L0 9.8 Z" fill="none" stroke="var(--color-primary)" stroke-width="1.5" opacity="0.35"/>
+                <path d="M17 39.3 L34 49 L34 68.8 L17 78.6 L0 68.8 L0 49 Z" fill="none" stroke="var(--color-primary)" stroke-width="1.5" opacity="0.35"/>
+              </pattern>
+            </defs>
+            <rect width="200" height="200" fill="url(#honeycomb)"/>
+          </svg>
+        </div>
+        <div class="hero-jar">
+          <svg viewBox="0 0 160 200" width="220" height="260">
+            <rect x="30" y="60" width="100" height="120" rx="14" fill="#F59E0B"/>
+            <rect x="30" y="60" width="100" height="120" rx="14" fill="url(#jarShine)"/>
+            <rect x="45" y="35" width="70" height="30" rx="6" fill="#92400E"/>
+            <rect x="40" y="20" width="80" height="18" rx="6" fill="#B45309"/>
+            <rect x="45" y="95" width="70" height="46" rx="4" fill="#FFFBEB" opacity="0.92"/>
+            <text x="80" y="112" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" fill="#92400E" font-weight="600">GOLDEN</text>
+            <text x="80" y="128" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" fill="#92400E" font-weight="600">HIVE</text>
+            <defs>
+              <linearGradient id="jarShine" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.25"/>
+                <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature strip -->
+  <section class="feature-strip" aria-label="Why choose Golden Hive Honey">
+    <div class="container feature-grid">
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C9 6 6 9 6 13a6 6 0 0 0 12 0c0-4-3-7-6-11Z" stroke="var(--color-primary)" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <div>
+          <h3>Raw &amp; Unfiltered</h3>
+          <p>Never heated past hive temperature, so every enzyme and flavor note stays intact.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h18M3 12l4-4M3 12l4 4" stroke="var(--color-primary)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h3>Hand-Harvested</h3>
+          <p>Every frame is checked and harvested by hand&mdash;no mass extraction, no rushing the bees.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.4" stroke="var(--color-primary)" stroke-width="1.8"/><path d="M5 21c1.2-4 4-6 7-6s5.8 2 7 6" stroke="var(--color-primary)" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <div>
+          <h3>Family Owned</h3>
+          <p>Three generations of beekeeping, still run by the same hands that started it.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2" stroke="var(--color-primary)" stroke-width="1.8"/><path d="M3 10h18" stroke="var(--color-primary)" stroke-width="1.8"/></svg>
+        <div>
+          <h3>Free Shipping</h3>
+          <p>Free shipping on all orders over $50, delivered straight to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our story -->
+  <section class="story" id="story">
+    <div class="container story-inner">
+      <div class="story-art" aria-hidden="true">
+        <svg viewBox="0 0 320 320" width="100%" height="100%">
+          <rect width="320" height="320" rx="24" fill="var(--color-secondary)"/>
+          <g transform="translate(60,70)">
+            <ellipse cx="100" cy="170" rx="120" ry="18" fill="#000" opacity="0.12"/>
+            <path d="M100 0c-40 30-70 70-70 110a70 70 0 0 0 140 0c0-40-30-80-70-110Z" fill="#F59E0B"/>
+            <path d="M40 90h120M35 110h130M45 130h110" stroke="#92400E" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+            <ellipse cx="65" cy="60" rx="16" ry="10" fill="#FFFBEB" opacity="0.5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Our Story</p>
+        <h2>A father, his bees, and twenty years of honey.</h2>
+        <p>
+          My dad started with two hives in the backyard because he was curious about bees.
+          Twenty years later, those two hives have grown into a full family apiary&mdash;and
+          honey that our neighbors ask for by name.
+        </p>
+        <p>
+          We still do things the slow way: checking each hive by hand, harvesting only when
+          the bees have capped their honey, and bottling it exactly as it comes out of the
+          extractor. No blending, no heating, no shortcuts.
+        </p>
+        <a class="story-link" href="#products">See what's in season &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Shop</p>
+        <h2>This season&rsquo;s harvest</h2>
+        <p class="section-sub">Small batches, bottled as they're harvested. Once a batch sells out, it's gone until next season.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-media" style="--jar-color:#F59E0B">
+            <svg viewBox="0 0 120 140" width="100%" height="140"><rect x="20" y="45" width="80" height="85" rx="10" fill="var(--jar-color)"/><rect x="30" y="25" width="60" height="24" rx="5" fill="#92400E"/></svg>
+          </div>
+          <h3>Wildflower Honey</h3>
+          <p class="product-desc">Light, floral, and versatile&mdash;our best seller.</p>
+          <div class="product-footer">
+            <span class="price">$12.00</span>
+            <button class="btn btn-primary btn-sm add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media" style="--jar-color:#D97706">
+            <svg viewBox="0 0 120 140" width="100%" height="140"><rect x="20" y="45" width="80" height="85" rx="10" fill="var(--jar-color)"/><rect x="30" y="25" width="60" height="24" rx="5" fill="#92400E"/></svg>
+          </div>
+          <h3>Clover Honey</h3>
+          <p class="product-desc">Mild and sweet, a family favorite for tea and toast.</p>
+          <div class="product-footer">
+            <span class="price">$11.00</span>
+            <button class="btn btn-primary btn-sm add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media" style="--jar-color:#B45309">
+            <svg viewBox="0 0 120 140" width="100%" height="140"><rect x="20" y="45" width="80" height="85" rx="10" fill="var(--jar-color)"/><rect x="30" y="25" width="60" height="24" rx="5" fill="#92400E"/></svg>
+          </div>
+          <h3>Buckwheat Honey</h3>
+          <p class="product-desc">Bold, dark, and rich&mdash;for those who like deeper flavor.</p>
+          <div class="product-footer">
+            <span class="price">$13.50</span>
+            <button class="btn btn-primary btn-sm add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media" style="--jar-color:#92400E">
+            <svg viewBox="0 0 120 140" width="100%" height="140"><rect x="15" y="40" width="90" height="60" rx="8" fill="var(--jar-color)"/></svg>
+          </div>
+          <h3>Raw Honeycomb</h3>
+          <p class="product-desc">Straight from the frame&mdash;comb and all.</p>
+          <div class="product-footer">
+            <span class="price">$16.00</span>
+            <button class="btn btn-primary btn-sm add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="container reviews-inner">
+      <blockquote>
+        <p>&ldquo;You can genuinely taste the difference between this and store-bought honey.
+        We buy a jar every month now.&rdquo;</p>
+        <cite>&mdash; Sarah M., repeat customer</cite>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Love that it's from a real family farm. The wildflower honey is incredible
+        on warm biscuits.&rdquo;</p>
+        <cite>&mdash; James T., repeat customer</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CTA banner -->
+  <section class="cta-banner" id="contact">
+    <div class="container cta-inner">
+      <div>
+        <h2>Get fresh honey news &amp; first access to new batches.</h2>
+        <p>No spam&mdash;just an email when a new harvest is ready.</p>
+      </div>
+      <form class="signup-form" id="signup-form">
+        <label class="visually-hidden" for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <button class="btn btn-primary" type="submit">Sign Up</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="logo" href="#top">
+        <svg class="logo-mark" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+          <polygon points="20,2 35,11 35,29 20,38 5,29 5,11" fill="var(--color-primary)"/>
+          <polygon points="20,9 29,14.5 29,25.5 20,31 11,25.5 11,14.5" fill="var(--color-background)"/>
+        </svg>
+        <span>Golden Hive <em>Honey Co.</em></span>
+      </a>
+      <p class="footer-tagline">Raw honey, harvested by hand, from our family to yours.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#story">Our Story</a>
+      <a href="#products">Honey</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <p class="footer-copy">&copy; <span id="year"></span> Golden Hive Honey Co. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
